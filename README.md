@@ -1,8 +1,8 @@
 # Numeric Volume Controls
 
-[![Download .geode](https://img.shields.io/badge/Download-.geode-2ea44f?style=for-the-badge)](https://github.com/astralytee/volume-percent/releases/latest/download/nneax.numeric_volume_controls.geode)
+[![Download .geode](https://img.shields.io/badge/Download-.geode-2ea44f?style=for-the-badge)](https://github.com/astralytee/volume-percent/releases/latest/download/astralytee.numeric_volume_controls.geode)
 
-> **One-click download:** [Download latest `.geode` (v1.0.0)](https://github.com/astralytee/volume-percent/releases/latest/download/nneax.numeric_volume_controls.geode) — drop it into your Geometry Dash `geode/mods/` folder.
+> **One-click download:** [Download latest `.geode` (v1.0.0)](https://github.com/astralytee/volume-percent/releases/latest/download/astralytee.numeric_volume_controls.geode) â€” drop it into your Geometry Dash `geode/mods/` folder.
 
 Adds clean, vanilla-styled percentage indicators directly above the **Music** and **SFX** volume sliders in the pause menu.
 
@@ -12,6 +12,6 @@ Adds clean, vanilla-styled percentage indicators directly above the **Music** an
 
 ## Installation
 
-1. Click **[Download latest `.geode`](https://github.com/astralytee/volume-percent/releases/latest/download/nneax.numeric_volume_controls.geode)** above.
+1. Click **[Download latest `.geode`](https://github.com/astralytee/volume-percent/releases/latest/download/astralytee.numeric_volume_controls.geode)** above.
 2. Copy the `.geode` file into your Geometry Dash `geode/mods/` folder (typically `C:\Program Files (x86)\Steam\steamapps\common\Geometry Dash\geode\mods\`).
 3. Launch Geometry Dash.
